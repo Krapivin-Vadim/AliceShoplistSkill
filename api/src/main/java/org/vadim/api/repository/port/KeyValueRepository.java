@@ -7,5 +7,7 @@ public interface KeyValueRepository {
 
     void removeItemById(String listKey, Integer id);
 
+    void removeItemByItemName(String listKey, String item);
+
     List<String> readList(String listKey);
 }

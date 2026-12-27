@@ -36,10 +36,8 @@ public class AbstractKeyValueService implements AliceService {
     }
 
     public ResponseDto removeItemFromList(AliceRequestDto request) {
-        List<String> items = repository.readList(LIST_KEY);
         String item = buildItemName(request);
-        Integer id = items.indexOf(item);
-        repository.removeItemById(LIST_KEY, id);
+        repository.removeItemByItemName(LIST_KEY, item);
         return new ResponseDto(ResponseTemplates.buildRemoveResponse(item));
     }
 

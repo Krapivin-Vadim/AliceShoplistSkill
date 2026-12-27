@@ -4,6 +4,8 @@ import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.stereotype.Service;
+import org.vadim.api.dto.AliceRequestDto;
+import org.vadim.api.dto.ResponseDto;
 import org.vadim.api.repository.port.KeyValueRepository;
 
 
@@ -15,5 +17,15 @@ public class AliceRedisService extends AbstractKeyValueService {
             @Qualifier("redisRepository") KeyValueRepository repository,
             @Value("${app.key-value.list-key}") String LIST_KEY) {
         super(repository, LIST_KEY);
+    }
+
+    @Override
+    public ResponseDto addItemToList(AliceRequestDto request) {
+        return super.addItemToList(request);
+    }
+
+    @Override
+    public ResponseDto removeItemFromList(AliceRequestDto request) {
+        return super.removeItemFromList(request);
     }
 }
