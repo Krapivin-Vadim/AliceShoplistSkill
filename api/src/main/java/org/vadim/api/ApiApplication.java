@@ -3,7 +3,7 @@ package org.vadim.api;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-@SpringBootApplication
+@SpringBootApplication(scanBasePackages = {"org.vadim.api", "org.vadim.common"})
 public class ApiApplication {
 
     public static void main(String[] args) {
