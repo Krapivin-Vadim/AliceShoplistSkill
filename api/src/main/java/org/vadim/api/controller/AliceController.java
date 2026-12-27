@@ -6,12 +6,12 @@ import org.springframework.web.bind.annotation.RestController;
 import org.vadim.api.dto.AliceRequestDto;
 import org.vadim.api.dto.AliceResponseDto;
 import org.vadim.api.dto.ResponseDto;
-import org.vadim.api.service.port.AliceProcessor;
+import org.vadim.api.service.port.AliceService;
 
 @RestController
 @RequestMapping("/alice")
 public class AliceController {
-    AliceProcessor processor;
+    AliceService processor;
 
     public ResponseEntity<AliceResponseDto> processRequest(AliceRequestDto request){
         ResponseDto response = processor.processRequest(request);
