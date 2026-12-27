@@ -13,8 +13,9 @@
     <version>0.0.1-SNAPSHOT</version>
     <packaging>pom</packaging>
     <modules>
+        <module>common</module>
         <module>api</module>
-        <module>bot</module>
+    <!--    <module>bot</module> -->
     </modules>
     <name>Alice-Shoplist-Skill</name>
     <description>Alice-Shoplist-Skill</description>
