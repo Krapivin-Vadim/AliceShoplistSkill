@@ -1,4 +1,4 @@
-package org.vadim.api.config;
+package org.vadim.common.config;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;

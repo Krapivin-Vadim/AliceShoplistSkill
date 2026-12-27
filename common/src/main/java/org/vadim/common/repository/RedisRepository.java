@@ -1,8 +1,8 @@
-package org.vadim.api.repository;
+package org.vadim.common.repository;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Repository;
-import org.vadim.api.repository.port.KeyValueRepository;
+import org.vadim.common.repository.port.KeyValueRepository;
 import redis.clients.jedis.RedisClient;
 
 import java.util.List;

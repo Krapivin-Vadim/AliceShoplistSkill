@@ -3,7 +3,7 @@ package org.vadim.api.service;
 import lombok.RequiredArgsConstructor;
 import org.vadim.api.dto.AliceRequestDto;
 import org.vadim.api.dto.ResponseDto;
-import org.vadim.api.repository.port.KeyValueRepository;
+import org.vadim.common.repository.port.KeyValueRepository;
 import org.vadim.api.service.port.AliceService;
 import org.vadim.api.util.ResponseTemplates;
 

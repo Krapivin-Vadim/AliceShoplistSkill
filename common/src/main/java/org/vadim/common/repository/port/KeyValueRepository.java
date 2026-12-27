@@ -1,4 +1,4 @@
-package org.vadim.api.repository.port;
+package org.vadim.common.repository.port;
 
 import java.util.List;
 

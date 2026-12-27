@@ -6,7 +6,7 @@ import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.stereotype.Service;
 import org.vadim.api.dto.AliceRequestDto;
 import org.vadim.api.dto.ResponseDto;
-import org.vadim.api.repository.port.KeyValueRepository;
+import org.vadim.common.repository.port.KeyValueRepository;
 
 
 @Service
